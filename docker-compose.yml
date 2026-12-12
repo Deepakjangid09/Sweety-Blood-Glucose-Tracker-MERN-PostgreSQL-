@@ -30,7 +30,7 @@ services:
       JWT_SECRET: ${JWT_SECRET:-replace-with-a-long-random-secret-key}
       JWT_EXPIRES_IN: ${JWT_EXPIRES_IN:-7d}
     ports:
-      - "5000:5000"
+      - "5002:5000"
 
   client:
     build: ./client

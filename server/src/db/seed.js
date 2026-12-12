@@ -9,8 +9,8 @@ import { READING_SLOTS } from '../utils/validation.js';
 const __filename = fileURLToPath(import.meta.url);
 
 export const DEMO_USER = {
-  name: 'Aarav Sharma',
-  email: 'demo@sweety.app',
+  name: 'Deepak Jangid',
+  email: 'deepak@sweety.app',
   password: 'Password123!',
 };
 

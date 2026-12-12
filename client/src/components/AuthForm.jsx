@@ -18,7 +18,7 @@ export function AuthForm() {
 
   const handleFillDemo = () => {
     setMode('login');
-    setEmail('demo@sweety.app');
+    setEmail('deepak@sweety.app');
     setPassword('Password123!');
     setError('');
   };
@@ -102,7 +102,7 @@ export function AuthForm() {
               id="auth-name"
               type="text"
               className="input"
-              placeholder="Aarav Sharma"
+              placeholder="Deepak Jangid"
               value={name}
               onChange={(e) => setName(e.target.value)}
               autoComplete="name"
