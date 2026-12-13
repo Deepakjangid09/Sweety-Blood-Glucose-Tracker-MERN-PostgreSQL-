@@ -154,7 +154,7 @@ export function AuthForm() {
       <div className="demo-box">
         <div>
           <strong>Demo account</strong>
-          <div>demo@sweety.app / Password123!</div>
+          <div>deepak@sweety.app / Password123!</div>
         </div>
         <button
           type="button"
