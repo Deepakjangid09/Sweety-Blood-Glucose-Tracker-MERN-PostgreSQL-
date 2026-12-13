@@ -31,7 +31,7 @@ Sweety is a full-stack web application for recording and reviewing blood glucose
 
 ### 1. Login
 
-![Sweety login screen]()
+![<img width="1363" height="768" alt="image" src="https://github.com/user-attachments/assets/e08a6f73-c5f6-4532-b521-fb8632f7e4fd" />]()
 
 ### 2. Reports dashboard
 
