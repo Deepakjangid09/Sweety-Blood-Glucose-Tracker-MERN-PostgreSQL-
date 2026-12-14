@@ -169,10 +169,7 @@ If either package uses a different test script name, follow the scripts listed i
 
 ## Project Purpose
 
-<<<<<<< HEAD
-The seed script creates a demo patient account with sample readings across today, the current month, and the previous month:
-
-- **Email**: `demo@sweety.app`
+- **Email**: `deepakdemo@sweety.app`
 - **Password**: `Password123!`
 
 ## How to Run Server, Client, and Tests
@@ -215,4 +212,26 @@ npm --prefix server test
 npm --prefix client test
 ```
 
+<<<<<<< Updated upstream
 
+=======
+Notes
+
+Assumptions
+
+- **Calendar Dates & Timezone**: Readings are stored as PostgreSQL `DATE` values (`YYYY-MM-DD`) and parsed without timezone shifting. "Date cannot be in the future" is evaluated against the server's local calendar date (`getLocalTodayString()`). In a multi-timezone deployment, passing or storing the patient's preferred IANA timezone would keep midnight boundaries exact for travelers.
+- **Validation Precedence**: When a date already has 4 readings (all 4 slots filled) and a user tries to add another reading on that date, the server and form check the daily limit (`count >= 4`) before the duplicate-slot check so `"You can add only 4 readings per day."` is clearly surfaced.
+- **Authentication Transport**: JWTs are stored in `localStorage` and sent via `Authorization: Bearer <token>` for simplicity in a single-page app.
+
+What I Would Improve With More Time
+
+- Store JWTs in `HttpOnly`, `SameSite=Lax` cookies with CSRF protection instead of `localStorage`.
+- Add Redis caching for report aggregations (invalidated on reading create/update/delete) and BullMQ daily reminder jobs for patients with fewer than 4 readings.
+- Add a Doctor role with patient assignment, clinical target-range customization per patient, and CSV/PDF export for clinic visits.
+- Run end-to-end tests with Playwright against a real PostgreSQL container in CI.
+
+This project demonstrates full-stack application development using React, Express, and PostgreSQL, including authentication, data validation, database design, reporting, chart visualization, testing, and Docker-based setup.
+
+d51e5b7 (Sweety glucose tracker)
+
+> > > > > > > Stashed changes
